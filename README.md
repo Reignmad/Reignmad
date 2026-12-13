@@ -84,7 +84,7 @@ An independent enterprise infrastructure lab demonstrating Windows Server admini
 - Joined a Windows workstation to the domain and validated login and account-administration workflows.
 - Documented the environment, configurations, and troubleshooting procedures.
 
-🔗 [**View Repository – Active Directory Lab**](https://github.com/Reignmad/ActiveDirectory-Lab.git)
+🔗 [**View Repository – Active Directory Lab**](https://github.com/Reignmad/Active-Directory-Lab.git)
 
 ---
 
