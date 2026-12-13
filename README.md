@@ -90,7 +90,20 @@ An independent enterprise infrastructure lab demonstrating Windows Server admini
 
 ### ☁️ CloudOps Deployment Monitoring
 
-🔗 [**View Repository – CloudOps Deployment Monitoring**](https://github.com/Reignmad/cloudops-deployment-monitoring)
+*Docker | Docker Compose | GitHub Actions | GHCR | Nginx | Prometheus | Grafana | Node Exporter | OCI Ubuntu VM*
+
+An automated CI/CD and observability platform demonstrating container orchestration, reverse proxying, systems monitoring, and cloud deployment on Oracle Cloud Infrastructure.
+
+**Implementation:**
+
+- Containerized a Node.js application (`./app/Dockerfile`) alongside Nginx (`1.27-alpine`), Prometheus (`v2.55.1`), Grafana (`11.3.1`), and Node Exporter (`v1.8.2`) using Docker Compose on an isolated bridge network (`cloudops-net`) with persistent volumes.
+- Configured Nginx as a reverse proxy on port `80` exposing `/health` and `/api/status` endpoints while routing internal container traffic.
+- Set up Prometheus and Node Exporter to scrape application and Linux host metrics, paired with Grafana (`:3001`) provisioned with a Prometheus datasource.
+- Built a two-stage GitHub Actions workflow (`build-and-push` and `deploy-to-oci`) that builds from `./app/Dockerfile`, pushes `:latest` and commit-SHA tags to GitHub Container Registry (GHCR), and deploys over SSH to an OCI Ubuntu VM.
+- Resolved lowercase GHCR repository naming constraints and subdirectory build context configuration to achieve end-to-end automated deployments on pushes to `main`.
+- Documented architecture, service networking, deployment runbooks, and troubleshooting lessons in a wiki-style repository README.
+
+🔗 [**View Repository – CloudOps Deployment Monitoring**](https://github.com/Reignmad/cloudops-deployment-monitoring.git)
 
 ---
 
