@@ -88,20 +88,9 @@ An independent enterprise infrastructure lab demonstrating Windows Server admini
 
 ---
 
-### 📊 Sales Performance Dashboard
+### ☁️ CloudOps Deployment Monitoring
 
-*Microsoft Power BI | DAX | Data Visualisation*
-
-An interactive Power BI dashboard developed to analyse sales performance and compare current and previous-year performance.
-
-**Implementation:**
-
-- Developed an interactive executive dashboard for Year-to-Date (YTD) and Prior Year-to-Date (PYTD) sales analysis.
-- Created DAX measures for sales, variance, gross profit percentage, and quantity.
-- Designed visualisations to identify trends and underperforming regions.
-- Applied filters for country, month, product type, and business metrics.
-
-🔗 [**View Repository – Sales Performance Dashboard**](https://github.com/Reignmad/Sales-Performance-Dashboard-for-Power-BI.git)
+🔗 [**View Repository – CloudOps Deployment Monitoring**](https://github.com/Reignmad/cloudops-deployment-monitoring)
 
 ---
 
